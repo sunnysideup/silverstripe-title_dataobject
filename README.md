@@ -8,14 +8,38 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/title_dataobject/d/monthly)](https://packagist.org/packages/sunnysideup/title_dataobject)
 
 
-## Documentation
+## TL;DR
+
+### Usage
+
+```php
 
 
+use Sunnysideup\TitleDataObject\Model\TitleDataObject;
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/title_dataobject/classes.xhtml)
+/**
+ * use MyListEntry::find_or_make('Title');
+ */
+class MyListEntry extends TitleDataObject
+{
 
+
+}
+
+```
+
+OR
+
+```php
+
+use Sunnysideup\TitleDataObject\Traits\FindOrCreate;
+
+class TopicPage extends Page
+{
+    use FindOrCreate;
+}
+
+```
 
 ## Requirements
 
